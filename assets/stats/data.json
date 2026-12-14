@@ -1,12 +1,12 @@
 {
   "user": "doyooning",
-  "updatedAt": "2026-12-13T09:10:46.797Z",
+  "updatedAt": "2026-12-14T09:34:06.270Z",
   "activityPeriod": {
-    "from": "2025-12-13",
-    "to": "2026-12-13"
+    "from": "2025-12-14",
+    "to": "2026-12-14"
   },
   "scope": "Public GitHub indexed activity and language bytes from owned public repositories including forks",
-  "commits": 1270,
+  "commits": 1267,
   "pullRequests": 145,
   "issues": 92,
   "repositories": 26,
